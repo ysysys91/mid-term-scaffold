@@ -1,0 +1,210 @@
+{
+  "address": "0x2238837319e4F5fc66E54039213a1Bb27Fa04769",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "tipper",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "TipReceived",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "owner",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "TipWithdrawn",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "getBalance",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "getMyTips",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        }
+      ],
+      "name": "getTipAmount",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "tip",
+      "outputs": [],
+      "stateMutability": "payable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "tips",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "withdrawTips",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "transactionHash": "0x9e030dc2ebdc16c5f27f56509780d8d8b932b568e859d12839b5407eb3b5253b",
+  "receipt": {
+    "to": null,
+    "from": "0xC624e170CA2F6c1a6795389558063531C1471452",
+    "contractAddress": "0x2238837319e4F5fc66E54039213a1Bb27Fa04769",
+    "transactionIndex": 78,
+    "gasUsed": "315200",
+    "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "blockHash": "0xece7cfd69c609a90058710befdcd45121bcaf48e568508f6edffbca1e461c33e",
+    "transactionHash": "0x9e030dc2ebdc16c5f27f56509780d8d8b932b568e859d12839b5407eb3b5253b",
+    "logs": [],
+    "blockNumber": 10710304,
+    "cumulativeGasUsed": "16697217",
+    "status": 1,
+    "byzantium": true
+  },
+  "args": [],
+  "numDeployments": 1,
+  "solcInputHash": "26a1e2a761be128e1d0de0870f8f3fc2",
+  "metadata": "{\"compiler\":{\"version\":\"0.8.30+commit.73712a01\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"tipper\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"TipReceived\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"TipWithdrawn\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"getBalance\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"getMyTips\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"}],\"name\":\"getTipAmount\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"owner\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"tip\",\"outputs\":[],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"name\":\"tips\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"withdrawTips\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"contracts/TipJar.sol\":\"TipJar\"},\"evmVersion\":\"paris\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\",\"useLiteralContent\":true},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[]},\"sources\":{\"contracts/TipJar.sol\":{\"content\":\"// SPDX-License-Identifier: UNLICENSED\\r\\npragma solidity ^0.8.13;\\r\\n\\r\\ncontract TipJar {\\r\\n    address public owner;\\r\\n\\r\\n    mapping(address => uint256) public tips;\\r\\n\\r\\n    event TipReceived(address indexed tipper, uint256 amount);\\r\\n    event TipWithdrawn(address indexed owner, uint256 amount);\\r\\n\\r\\n    constructor() {\\r\\n        owner = msg.sender;\\r\\n    }\\r\\n\\r\\n    modifier onlyOwner() {\\r\\n        require(msg.sender == owner, \\\"Only the owner can call this function.\\\");\\r\\n        _;\\r\\n    }\\r\\n\\r\\n    function tip() public payable {\\r\\n        require(msg.value > 0, \\\"You must send a tip to use this function.\\\");\\r\\n        tips[msg.sender] += msg.value;\\r\\n        emit TipReceived(msg.sender, msg.value);\\r\\n    }\\r\\n\\r\\n    function withdrawTips() public onlyOwner {\\r\\n        uint256 contractBalance = address(this).balance;\\r\\n        require(contractBalance > 0, \\\"There are no tips to withdraw.\\\");\\r\\n\\r\\n        (bool success, ) = payable(owner).call{value: contractBalance}(\\\"\\\");\\r\\n        require(success, \\\"Transfer failed.\\\");\\r\\n\\r\\n        emit TipWithdrawn(owner, contractBalance);\\r\\n    }\\r\\n\\r\\n    function getBalance() public view returns (uint256) {\\r\\n        return address(this).balance;\\r\\n    }\\r\\n\\r\\n    function getTipAmount(address user) public view returns (uint256) {\\r\\n        return tips[user];\\r\\n    }\\r\\n\\r\\n    function getMyTips() public view returns (uint256) {\\r\\n        return tips[msg.sender];\\r\\n    }\\r\\n}\",\"keccak256\":\"0x51839d2173f9936ce6eebdec46c8c91d5f44d48bd7c4aefd9d7bdbb554756d35\",\"license\":\"UNLICENSED\"}},\"version\":1}",
+  "bytecode": "0x6080604052348015600f57600080fd5b50600080546001600160a01b03191633179055610455806100316000396000f3fe6080604052600436106100705760003560e01c80632755cd2d1161004e5780632755cd2d146100fa5780633aaa74b2146101045780638da5cb5b14610119578063b33223eb1461015157600080fd5b806312065fe014610075578063194b0b2d146100975780631b21bc30146100cd575b600080fd5b34801561008157600080fd5b50475b6040519081526020015b60405180910390f35b3480156100a357600080fd5b506100846100b23660046103c8565b6001600160a01b031660009081526001602052604090205490565b3480156100d957600080fd5b506100846100e83660046103c8565b60016020526000908152604090205481565b610102610173565b005b34801561011057600080fd5b50610102610235565b34801561012557600080fd5b50600054610139906001600160a01b031681565b6040516001600160a01b03909116815260200161008e565b34801561015d57600080fd5b5033600090815260016020526040902054610084565b600034116101da5760405162461bcd60e51b815260206004820152602960248201527f596f75206d7573742073656e6420612074697020746f20757365207468697320604482015268333ab731ba34b7b71760b91b60648201526084015b60405180910390fd5b33600090815260016020526040812080543492906101f99084906103f8565b909155505060405134815233907fd870bae925cfee4bcba43c4af9dd73d2355dfaf3bb76145be3857b4ec634ab9f9060200160405180910390a2565b6000546001600160a01b0316331461029e5760405162461bcd60e51b815260206004820152602660248201527f4f6e6c7920746865206f776e65722063616e2063616c6c20746869732066756e60448201526531ba34b7b71760d11b60648201526084016101d1565b47806102ec5760405162461bcd60e51b815260206004820152601e60248201527f546865726520617265206e6f207469707320746f2077697468647261772e000060448201526064016101d1565b600080546040516001600160a01b039091169083908381818185875af1925050503d8060008114610339576040519150601f19603f3d011682016040523d82523d6000602084013e61033e565b606091505b50509050806103825760405162461bcd60e51b815260206004820152601060248201526f2a3930b739b332b9103330b4b632b21760811b60448201526064016101d1565b6000546040518381526001600160a01b03909116907fb90a88a5e6d88aa2baf23e87edd29a157df95572bb85a56cdaeaf0b00b548d1c9060200160405180910390a25050565b6000602082840312156103da57600080fd5b81356001600160a01b03811681146103f157600080fd5b9392505050565b8082018082111561041957634e487b7160e01b600052601160045260246000fd5b9291505056fea2646970667358221220681ec2e0ab58ca5e844aad336e34a62d62ef733788cfc3df3e9065fd7cf0aa1264736f6c634300081e0033",
+  "deployedBytecode": "0x6080604052600436106100705760003560e01c80632755cd2d1161004e5780632755cd2d146100fa5780633aaa74b2146101045780638da5cb5b14610119578063b33223eb1461015157600080fd5b806312065fe014610075578063194b0b2d146100975780631b21bc30146100cd575b600080fd5b34801561008157600080fd5b50475b6040519081526020015b60405180910390f35b3480156100a357600080fd5b506100846100b23660046103c8565b6001600160a01b031660009081526001602052604090205490565b3480156100d957600080fd5b506100846100e83660046103c8565b60016020526000908152604090205481565b610102610173565b005b34801561011057600080fd5b50610102610235565b34801561012557600080fd5b50600054610139906001600160a01b031681565b6040516001600160a01b03909116815260200161008e565b34801561015d57600080fd5b5033600090815260016020526040902054610084565b600034116101da5760405162461bcd60e51b815260206004820152602960248201527f596f75206d7573742073656e6420612074697020746f20757365207468697320604482015268333ab731ba34b7b71760b91b60648201526084015b60405180910390fd5b33600090815260016020526040812080543492906101f99084906103f8565b909155505060405134815233907fd870bae925cfee4bcba43c4af9dd73d2355dfaf3bb76145be3857b4ec634ab9f9060200160405180910390a2565b6000546001600160a01b0316331461029e5760405162461bcd60e51b815260206004820152602660248201527f4f6e6c7920746865206f776e65722063616e2063616c6c20746869732066756e60448201526531ba34b7b71760d11b60648201526084016101d1565b47806102ec5760405162461bcd60e51b815260206004820152601e60248201527f546865726520617265206e6f207469707320746f2077697468647261772e000060448201526064016101d1565b600080546040516001600160a01b039091169083908381818185875af1925050503d8060008114610339576040519150601f19603f3d011682016040523d82523d6000602084013e61033e565b606091505b50509050806103825760405162461bcd60e51b815260206004820152601060248201526f2a3930b739b332b9103330b4b632b21760811b60448201526064016101d1565b6000546040518381526001600160a01b03909116907fb90a88a5e6d88aa2baf23e87edd29a157df95572bb85a56cdaeaf0b00b548d1c9060200160405180910390a25050565b6000602082840312156103da57600080fd5b81356001600160a01b03811681146103f157600080fd5b9392505050565b8082018082111561041957634e487b7160e01b600052601160045260246000fd5b9291505056fea2646970667358221220681ec2e0ab58ca5e844aad336e34a62d62ef733788cfc3df3e9065fd7cf0aa1264736f6c634300081e0033",
+  "devdoc": {
+    "kind": "dev",
+    "methods": {},
+    "version": 1
+  },
+  "userdoc": {
+    "kind": "user",
+    "methods": {},
+    "version": 1
+  },
+  "storageLayout": {
+    "storage": [
+      {
+        "astId": 3,
+        "contract": "contracts/TipJar.sol:TipJar",
+        "label": "owner",
+        "offset": 0,
+        "slot": "0",
+        "type": "t_address"
+      },
+      {
+        "astId": 7,
+        "contract": "contracts/TipJar.sol:TipJar",
+        "label": "tips",
+        "offset": 0,
+        "slot": "1",
+        "type": "t_mapping(t_address,t_uint256)"
+      }
+    ],
+    "types": {
+      "t_address": {
+        "encoding": "inplace",
+        "label": "address",
+        "numberOfBytes": "20"
+      },
+      "t_mapping(t_address,t_uint256)": {
+        "encoding": "mapping",
+        "key": "t_address",
+        "label": "mapping(address => uint256)",
+        "numberOfBytes": "32",
+        "value": "t_uint256"
+      },
+      "t_uint256": {
+        "encoding": "inplace",
+        "label": "uint256",
+        "numberOfBytes": "32"
+      }
+    }
+  }
+}
